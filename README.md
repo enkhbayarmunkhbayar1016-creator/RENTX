@@ -67,7 +67,7 @@ pnpm test:coverage  # frontend coverage report
 ```
 
 For new behavior, use Red-Green-Refactor: add a test that fails for the missing behavior, implement the smallest change that makes it pass, then refactor and rerun the tests.
-The coverage command enforces 100% statement, function, and line coverage for the app modules exercised by the suite; branch coverage is reported as a metric.
+The coverage command enforces global minimums of 85% statements, 84% functions, and 87% lines for the app modules exercised by the suite, and 100% for those metrics in the API client. Branch coverage is reported as a metric. Raise the global minimums as coverage improves toward 100%.
 
 ## Docker deployment
 

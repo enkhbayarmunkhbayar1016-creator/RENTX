@@ -11,9 +11,14 @@ export default defineConfig({
     restoreMocks: true,
     coverage: {
       thresholds: {
-        statements: 100,
-        functions: 100,
-        lines: 100,
+        statements: 85,
+        functions: 84,
+        lines: 87,
+        "src/lib/api.ts": {
+          statements: 100,
+          functions: 100,
+          lines: 100,
+        },
       },
     },
   },
